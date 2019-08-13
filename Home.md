@@ -8,3 +8,4 @@
 * [ ] publish
 * [ ] reload button
 * [ ] save button - export to json? save as bookmarks?
+* [ ] search??
