@@ -7,5 +7,7 @@
 * [x] license
 * [x] publish
 * [ ] reload button
+* [ ] add "go" button (instead of clicking entire item)
+* [ ] add copy button to copy url
 * [ ] save button - export to json? save as bookmarks?
 * [ ] search??
