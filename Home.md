@@ -5,7 +5,7 @@
 * [x] style like Synced Tabs sidebar?
 * [x] readme
 * [x] license
-* [ ] publish
+* [x] publish
 * [ ] reload button
 * [ ] save button - export to json? save as bookmarks?
 * [ ] search??
