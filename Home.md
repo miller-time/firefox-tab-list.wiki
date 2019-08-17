@@ -11,3 +11,4 @@
 * [ ] add copy button to copy url
 * [ ] save button - export to json? save as bookmarks?
 * [ ] search??
+* [ ] shortcut key
