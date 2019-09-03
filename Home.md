@@ -6,10 +6,10 @@
 * [x] readme
 * [x] license
 * [x] publish
-* [ ] reload button
-* [ ] scroll to top button
-* [ ] add "go" button (instead of clicking entire item)
-* [ ] add copy button to copy url
+* [ ] reload button ([#1](https://github.com/miller-time/firefox-tab-list/issues/1))
+* [ ] scroll to top button ([#2](https://github.com/miller-time/firefox-tab-list/issues/2))
+* [ ] add "go" button (instead of clicking entire item) ([#3](https://github.com/miller-time/firefox-tab-list/issues/3))
+* [ ] add copy button to copy url ([#4](https://github.com/miller-time/firefox-tab-list/issues/4))
 * [ ] save button - export to json? save as bookmarks?
-* [ ] search??
+* [ ] search?? ([#5](https://github.com/miller-time/firefox-tab-list/issues/5))
 * [ ] shortcut key
