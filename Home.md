@@ -18,3 +18,4 @@
 
 * [WebExtensions docs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions)
 * [Photon Design System](https://design.firefox.com/photon/index.html)
+* [Tab List Sidebar - Versions](https://addons.mozilla.org/en-US/developers/addon/tab-list-sidebar/versions)
