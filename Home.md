@@ -6,7 +6,7 @@
 * [x] readme
 * [x] license
 * [x] publish
-* [ ] reload button ([#1](https://github.com/miller-time/firefox-tab-list/issues/1))
+* [x] reload button ([#1](https://github.com/miller-time/firefox-tab-list/issues/1))
 * [ ] scroll to top button ([#2](https://github.com/miller-time/firefox-tab-list/issues/2))
 * [ ] add "go" button (instead of clicking entire item) ([#3](https://github.com/miller-time/firefox-tab-list/issues/3))
 * [ ] add copy button to copy url ([#4](https://github.com/miller-time/firefox-tab-list/issues/4))
