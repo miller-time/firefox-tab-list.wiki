@@ -13,3 +13,7 @@
 * [ ] save button - export to json? save as bookmarks?
 * [ ] search?? ([#5](https://github.com/miller-time/firefox-tab-list/issues/5))
 * [ ] shortcut key
+
+### Reference
+
+* [WebExtensions docs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions)
